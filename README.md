@@ -1,6 +1,6 @@
 # Melbourne House Prices: Data Cleaning and EDA
 
-**Team:** Sindhuja Davuluri, Soumyajyoti Datta, Breno Sader, Diego
+**Team:** Breno Sader, Diego Alpizar, Sindhuja Davuluri, Soumyajyoti Datta
 
 **Course:** AI Methods I - Day 1: Data cleaning and EDA (IAAC MaAI 2026/27)
 
